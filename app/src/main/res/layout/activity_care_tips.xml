@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#121212">
+
+    <!-- Top Section (Animax Logo & Text) -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingBottom="10dp">
+
+        <ImageView
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:src="@drawable/logo"
+            android:contentDescription="Animax Logo" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="ANIMAX"
+            android:textSize="24sp"
+            android:textColor="#03A9F4"
+            android:paddingStart="10dp"
+            android:textStyle="bold"/>
+    </LinearLayout>
+
+    <!-- Title -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Pet Care Tips"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="#FFFFFF"
+        android:gravity="center"
+        android:paddingBottom="16dp"/>
+
+    <!-- Static Care Tips -->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="🐾 Keep your pet hydrated and feed them nutritious food.\n\n🛁 Regular grooming helps maintain healthy skin and fur.\n\n🎾 Ensure daily exercise to keep your pet active and happy.\n\n💊 Visit the vet regularly for checkups and vaccinations."
+        android:textSize="19sp"
+        android:textColor="#E0E0E0"
+        android:paddingBottom="20dp"/>
+
+    <!-- YouTube Link Image -->
+    <ImageView
+        android:id="@+id/youtube_link"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+
+        android:src="@drawable/link"
+        android:contentDescription="YouTube Link"
+        android:layout_gravity="center"
+        android:paddingTop="10dp"/>
+</LinearLayout>

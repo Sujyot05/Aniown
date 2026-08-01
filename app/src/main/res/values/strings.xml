@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Aniown</string>
+    <string-array name="pet_types">
+        <item>Cat</item>
+        <item>Dog</item>
+        <item>Other</item>
+    </string-array>
+</resources>

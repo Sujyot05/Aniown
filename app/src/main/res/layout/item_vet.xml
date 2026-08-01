@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="10dp"
+    android:background="@drawable/card_background">
+
+    <!-- Vet Image -->
+    <ImageView
+        android:id="@+id/ivVetImage"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/vet_image_placeholder"
+        android:layout_gravity="center_horizontal"/>
+
+    <!-- Vet Name -->
+    <TextView
+        android:id="@+id/tvVetName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Vet Name"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="@android:color/black"
+        android:gravity="center"
+        android:paddingTop="8dp"/>
+
+    <!-- Vet Phone -->
+    <TextView
+        android:id="@+id/tvVetPhone"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Phone: +91 XXXXXXXXXX"
+        android:textSize="14sp"
+        android:textColor="@android:color/darker_gray"
+        android:gravity="center"
+        android:paddingTop="4dp"/>
+
+    <!-- Vet Address -->
+    <TextView
+        android:id="@+id/tvVetAddress"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Vet Address"
+        android:textSize="14sp"
+        android:textColor="@android:color/darker_gray"
+        android:gravity="center"
+        android:paddingTop="4dp"/>
+
+    <!-- Locate Button -->
+    <Button
+        android:id="@+id/btnLocate"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Locate"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="@android:color/white"
+        android:backgroundTint="@color/blue"
+        android:layout_marginTop="8dp"
+        android:padding="10dp"/>
+</LinearLayout>

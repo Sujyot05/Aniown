@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="20dp"
+    android:background="#000000">
+
+    <!-- Animax Logo -->
+    <ImageView
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:src="@drawable/logo"
+        android:contentDescription="Animax Logo"
+        android:layout_marginBottom="10dp"/>
+
+    <!-- Animax Text -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="ANIMAX.INC"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#00A2E8"
+        android:layout_marginBottom="20dp"/>
+
+    <!-- Description -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Join Animax! Get connected to the biggest pet community, grow your business, and help pet lovers across the world."
+        android:textSize="16sp"
+        android:textColor="#FFFFFF"
+        android:gravity="center"
+        android:padding="10dp"
+        android:layout_marginBottom="30dp"/>
+
+    <!-- Join as Vet -->
+    <Button
+        android:id="@+id/btnJoinVet"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Join Animax as a Vet"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#00A2E8"
+        android:padding="12dp"
+        android:layout_marginBottom="15dp"/>
+
+    <!-- Join as Pet Store Partner -->
+    <Button
+        android:id="@+id/btnJoinPetStore"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Join Animax as a Pet Store Partner"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#00A2E8"
+        android:padding="12dp"
+        android:layout_marginBottom="20dp"/>
+
+    <!-- Registration Info -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="To register, click the button above. Our team will verify and get in touch with you."
+        android:textSize="14sp"
+        android:textColor="#AAAAAA"
+        android:gravity="center"
+        android:padding="10dp"/>
+
+</LinearLayout>
